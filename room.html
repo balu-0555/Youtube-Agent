@@ -1,0 +1,39 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Floor 13 • Series room</title>
+<style>
+*{box-sizing:border-box}body{background:#0d1119;color:#f4eee7;margin:0 auto;max-width:1150px;padding:26px;font:16px/1.45 system-ui}a,small,b{color:#ffbe7e}h1{font-size:42px;letter-spacing:-2px;margin:12px 0}h2{margin-bottom:8px}button,input,select,textarea{font:inherit;color:inherit;background:#222c39;border:1px solid #465064;border-radius:9px;padding:9px}button{cursor:pointer}button:hover{border-color:#ffbe7e}textarea{width:100%;resize:vertical}section{display:grid;grid-template-columns:115px 1fr 140px 83px 83px;gap:12px;align-items:center;border-top:1px solid #303846;padding:14px 0}input,select{width:100%}label{font-size:14px;color:#ced6df}aside{background:#161e2a;padding:16px;border-radius:12px;margin:15px 0}footer{position:sticky;bottom:0;padding:12px;background:#101823fa;border-top:1px solid #516076}#report{display:block;max-height:115px;overflow:auto;white-space:pre-line;color:#ffce94;margin-bottom:8px}#render{background:#ffb26a;color:#111;font-weight:700}#effects button{margin:4px}audio{vertical-align:middle;width:250px}summary{cursor:pointer}a{margin-right:16px}@media(max-width:780px){section{grid-template-columns:1fr 1fr 1fr}section textarea,section b{grid-column:1/-1}body{padding:12px}}
+</style>
+<a href="/">← Studio</a><a href="/casting">Casting</a>
+<h1>Floor 13 <small>/ 01</small></h1>
+The Call &nbsp; · &nbsp; Alex / Fable &nbsp; · &nbsp; Maya / Nicole
+<aside><details><summary>Series memory · characters, rules and future reveals</summary><p>Private notes saved with each cut. Keep later reveals out of the dialogue.</p><textarea id="memory" rows="16"></textarea></details></aside>
+<aside><b>Earshot · automated Foley</b><p>Preview the local sounds. Studio places them against the new speech timing each time you render.</p><div id="effects"></div><audio controls id="sample"></audio> <label>Effects level <output id="level"></output><input id="gain" type="range" min="0" max="1.5" step=".05"></label></aside>
+<h2>Voice direction</h2><p>Each row follows a fixed shot. Pace is a multiplier. Pauses are in seconds. Leave room in shot 10 for both knocks.</p>
+<div id="shots"></div>
+<footer><output id="report">Check the 11 story rules before rendering.</output><button id="check">Check continuity</button> <button id="save">Save</button> <button id="render">Render new cut</button> <a href="/">Studio exports</a></footer>
+<script>
+const el=id=>document.getElementById(id)
+let cfg
+async function init(){
+ const r=await fetch('/room/data'),data=await r.json();cfg=data.config
+ el('memory').value=cfg.memory
+ el('gain').value=cfg.foley
+ el('gain').oninput=()=>el('level').textContent=Math.round(100*el('gain').value)+'%'
+ el('gain').oninput()
+ for(let [k,v] of Object.entries(data.bank)){
+ let b=document.createElement('button');b.textContent='▶ '+k;b.title=v.design;b.onclick=()=>{el('sample').src='/room/effect/'+k;el('sample').play()};el('effects').append(b)}
+ cfg.scenes.forEach((row,i)=>{
+ let s=document.createElement('section')
+ s.innerHTML='<b></b><textarea rows="2" maxlength="160"></textarea><label>Delivery<select><option>Natural</option><option>Confiding</option><option>Urgent</option><option>Hushed</option><option>Stunned</option></select></label><label>Pace<input type="number" step=".01" min=".86" max="1.15"></label><label>Pause<input type="number" step=".01" max="5"></label>'
+ s.children[0].textContent=(i+1)+' / '+([4,13,15,16].includes(i)?'Maya':[5,14].includes(i)?'Alex · call':'Alex')
+ let fields=s.querySelectorAll('textarea,select,input')
+ ;['text','style','pace','pause'].forEach((key,n)=>{fields[n].value=row[key];fields[n].oninput=()=>row[key]=n>1?+fields[n].value:fields[n].value})
+ el('shots').append(s)})
+ for(let action of ['check','save','render'])el(action).onclick=async()=>{
+ cfg.memory=el('memory').value;cfg.foley=+el('gain').value
+ el(action).disabled=true
+ try{let r=await fetch('/room/'+action,{method:'POST',headers:{'Content-Type':'application/json','X-Studio':'1'},body:JSON.stringify(cfg)}),v=await r.json()
+ el('report').textContent=v.error||v.message||v.issues.join('\n')||'All 11 Floor 13 rules passed. Review dialogue for logic and tone.'}
+ catch{el('report').textContent='Studio unavailable. Check the local server.'}finally{el(action).disabled=false}}
+}
+init()
+</script>

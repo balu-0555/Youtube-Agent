@@ -1,0 +1,204 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Odd Hour Stories · Studio</title>
+<style>
+*{box-sizing:border-box}body{background:#101216;color:#f8f5ec;font:16px/1.5 system-ui;margin:auto;width:min(960px,92%)}header,section,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:25px 0;border-bottom:1px solid #303239}header b{letter-spacing:.12em;font-size:14px}i{color:#ffae70}a,button,select{font:inherit;color:inherit;cursor:pointer;text-decoration:none;border:1px solid #343740;border-radius:10px;padding:9px 14px;background:#22252d}button:hover,a:hover,select:hover{border-color:#ffbe91}button:disabled{opacity:.5;cursor:progress}main{max-width:780px;margin:65px auto 48px}h1{font-size:clamp(32px,5vw,48px);letter-spacing:-.05em;line-height:1.08;margin:10px 0 18px}small,p,summary,footer{color:#afb5c0;font-size:14px}p{margin:8px 0 20px}form,dialog{border:1px solid #383d47;border-radius:18px;background:#1a1d24;color:inherit;padding:18px}textarea{font:inherit;color:inherit;resize:vertical;width:100%;background:transparent;border:none;padding:8px;min-height:92px}textarea::placeholder{color:#9299aa}.primary{background:#ffb67f;color:#21150d;font-weight:700;border:0;padding:12px 22px}.bar{justify-content:flex-start}.bar .primary{margin-left:auto}details{padding:14px 4px}summary{cursor:pointer}#feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(275px,100%),1fr));gap:15px}article{border:1px solid #303642;padding:15px;background:#191c22;border-radius:16px;overflow-wrap:anywhere}article img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:9px}article b{display:block;margin:9px 0}article small{display:block;margin:6px 0 12px}article button,article a{font-size:14px;display:inline-block;margin:4px 5px 2px 0}#health{margin-right:auto;font-size:12px}#msg{color:#ffbf90}footer{padding:22px 0 50px}dialog{width:min(650px,94%);max-height:92vh}dialog::backdrop{background:#08090bea}video{display:block;width:100%;max-height:52vh;background:black;margin:12px 0}#notes{white-space:pre-wrap;overflow-wrap:anywhere}#extra{display:flex;gap:10px;flex-wrap:wrap}#extra label{font-size:14px;display:grid;gap:6px}input{color:inherit;background:#20232a;border:1px solid #404450;padding:12px;border-radius:8px}#more[hidden]{display:none}@media(max-width:620px){main{margin:36px auto}header a{font-size:13px}select{max-width:100%;flex:1}#create{width:100%}#health{display:none}}
+</style>
+<header><b><i>▶</i> ODD HOUR STORIES</b><small id=health>Connecting…</small><a href="#feed">My cuts ↓</a></header>
+<main><small id=mode>NEW VIDEO</small><h1>What’s the story?</h1>
+<p><span id=tip>Paste your script or choose Idea to have the local writer draft one.</span></p>
+<form id=maker><textarea id=brief maxlength=12000 aria-label="Story idea" placeholder="A night guard finds a photograph of tomorrow’s shift…"></textarea>
+<div id=hookChoices></div><div class=bar><select id=sourceMode aria-label="Story input"><option value=script>My script</option><option value=idea>Idea</option></select><input id=genre list=genres placeholder="Genre · Auto" aria-label="Genre or custom blend" maxlength=60 style="width:155px"><datalist id=genres></datalist><select id=writer aria-label="Story writer"><option value=local>Local writer</option><option value=gemini>Gemini API</option></select><select id=kind aria-label="Story type"><option value=Standalone>Single video</option><option value=Serial>Series · Part 1</option></select>
+<select id=look aria-label="Visual style"><option value=story3d>Animated story</option><option value=motion>Video clips · 3-shot plan</option><option value=film>Cinematic noir</option><option value=etching>Ink &amp; ember</option><option value=pastel>Watercolor</option></select>
+<button class=primary id=create>Create →</button></div></form><small id=help>Video mode writes a shot plan. Add your footage in the editor before rendering.</small><button id=toon hidden>Render pilot locally</button>
+<details><summary>Preferences · format, audience and exclusions</summary><div id=extra><label>Narrator<select id=actor><option value=bm_fable>Fable</option><option value=af_nicole>Nicole</option><option value=af_heart>Heart</option><option value=am_michael>Michael</option></select></label><label>Format<select id=ratio><option value=Short>Short · vertical</option><option value=Wide>Wide · landscape</option></select></label><label>Audience<input id=audience value="Global suspense and mystery"></label><label>Skip topics<input id=exclude value="moon, lunar"></label></div></details>
+<small id=msg role=status></small></main>
+<section><h2>Recent projects</h2><button id=more>Show all</button></section><div id=feed></div>
+<footer>Private workspace · Download and post when ready.</footer>
+<style>
+#room{width:min(1020px,94vw);max-width:96vw;max-height:94vh;padding:22px;box-sizing:border-box}
+#room::backdrop{background:#05060be6}#room header{padding:0 0 14px;gap:10px}#desk{display:grid;grid-template-columns:minmax(230px,40%) 1fr;gap:22px}
+#desk[hidden]{display:none}#desk video{max-height:60vh;margin:0 0 10px;border-radius:12px}#takes{display:grid;gap:5px;max-height:26vh;overflow:auto;margin-bottom:12px}
+#takes button{text-align:left;font-size:14px;padding:10px;background:#262a34;color:#eee}
+#takes button.pick{background:#ffe1a0;color:#191820}#room textarea{height:88px;min-height:0;padding:10px;font-size:16px}
+#selectors{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;margin:10px 0}
+#selectors label{font-size:12px;color:#b5baca}#selectors select{display:block;width:100%;padding:8px;font-size:14px}
+#promo{white-space:pre-line;font-size:14px}#progress{display:block;white-space:pre-line;padding:8px 0}
+#room button{font-size:14px}#room .bar{flex-wrap:wrap}#desk a{display:inline-block;margin:4px 10px 6px 0}
+@media(max-width:710px){#desk{grid-template-columns:1fr}#desk video{max-height:34vh}#takes{max-height:15vh}}
+</style>
+<dialog id=room><header><strong id=roomTitle>Editor room</strong><button id=exitRoom>Close</button></header><small id=progress role=status></small>
+<div id=desk hidden><div><video id=monitor controls playsinline preload=metadata></video><a id=saveMp4 download>↓ Video</a><a id=saveZip download>↓ Full package</a><details open><summary>Posting notes</summary><div id=promo></div><button id=copyPost>Copy caption & tags</button><details><summary>Use my engagement data</summary><small>Import CSV with hour_utc and engagement_rate (0–100), one row per post. Replaces the previous local sample. Compare at least two hours with three posts each.</small><input id=sampleHours type=file accept=".csv" style="max-width:100%"></details></details></div>
+<div><div id=takes></div><small id=lineName></small><textarea id=dialogue maxlength=200></textarea><div id=selectors></div>
+<div class=bar><button id=applyCut class=primary>Save new cut</button><button id=retake>Redo shot</button><button id=editAll>Full script</button></div><small>One line per shot. Keep a similar length to preserve timing. Redo changes the camera angle. Previous cuts stay in My cuts.</small></div></div></dialog>
+
+<dialog id=screen><section><b id=heading></b><button id=close>Close</button></section><video controls id=movie></video><div id=actions></div><details><summary>Production notes</summary><p id=notes></p></details></dialog>
+<script>
+const $=id=>document.getElementById(id),base=id=>'/media/'+id+'/',get=id=>request(base(id)+'project.json')
+let all=false,last='',models=[],items=[],parentCut=null,busy=false
+async function request(url,data){
+ const r=await fetch(url,data?{method:'POST',headers:{'Content-Type':'application/json','X-Studio':'1'},body:JSON.stringify(data)}:{cache:'no-store'})
+ const body=await r.json().catch(()=>({error:'Studio could not read that response.'}))
+ if(!r.ok)throw Error(body.error||'Studio is busy. Retry shortly.')
+ return body
+}
+function say(s){$('msg').textContent=s}
+function add(node,tag,label){let el=document.createElement(tag);el.textContent=label;node.append(el);return el}
+function link(node,label,url){add(node,'a',label).href=url}
+function act(node,label,fn){let b=add(node,'button',label);b.onclick=async()=>{b.disabled=true;try{await fn()}catch(e){say(e.message);$('msg').scrollIntoView()}finally{b.disabled=false}}}
+async function health(){try{models=(await request('/models')).llm;$('health').textContent=models.length?'● Local models online':'Ollama offline · check again shortly'}catch{$('health').textContent='Offline · run Start Studio.cmd'}}
+$('toon').onclick=async()=>{try{$('toon').disabled=true;await request('/animation/tunnel',{});say('Animation queued.');await refresh()}catch(e){say(e.message)}finally{$('toon').disabled=false}}
+async function queue(q){
+ if(busy)return
+ busy=true;$('create').disabled=true;say('Connecting to the local writer…')
+ try{
+ await health();if(!models.length)throw Error('Start Ollama and try again. Your idea is saved.')
+ q.model=models.includes('qwen2.5:3b')?'qwen2.5:3b':models[0]
+ await request('/producer/automatic',q)
+ say('Queued below. You can close this tab while Studio works.')
+ parentCut=null;$('kind').options[1].text='Series · Part 1';$('kind').value='Standalone';$('brief').value='';$('mode').textContent='NEW VIDEO';remember();await refresh()
+ }finally{busy=false;$('create').disabled=false}
+}
+function edit(node,id){if(items.find(r=>r.id===id)?.engine==='story3d'){act(node,'Edit story',()=>reopenStory(id));return}link(node,'Edit cut','/editor?edit='+id)}
+async function review(r){
+ const d=await get(r.id),actions=$('actions');actions.replaceChildren();$('heading').textContent=r.title
+ $('movie').src=base(r.id)+'video.mp4';$('notes').textContent=[d.signalNote,d.reviewNotes].filter(Boolean).join('\n')||'No notes.'
+ if(d.engine!=='toon')edit(actions,r.id);link(actions,'Download',base(r.id)+'package.zip');if(d.engine!=='story3d')link(actions,'Prepare post','/editor?post='+r.id)
+ if(d.structure==='Serial'&&d.continuity)act(actions,'Next part',async()=>{
+ $('screen').close();parentCut=d;$('kind').value='Serial';$('kind').options[1].text='Series · Part '+(Number(d.part)+1)
+ $('mode').textContent='CONTINUE · '+d.title;$('brief').value='';$('look').value=d.palette||'film';$('ratio').value=d.format;$('brief').focus();scrollTo(0,0)
+ })
+ $('screen').showModal()
+}
+$('screen').onclose=()=>{$('movie').pause();$('movie').removeAttribute('src');$('movie').load()}
+$('close').onclick=()=>$('screen').close()
+$('kind').onchange=()=>{if($('kind').value==='Standalone'){parentCut=null;$('mode').textContent='NEW VIDEO';$('kind').options[1].text='Series · Part 1'}}
+function paint(){
+ $('feed').replaceChildren();$('more').hidden=items.length<=3;$('more').textContent=all?'Show recent':'Show all ('+items.length+')'
+ const visible=all?items:items.filter(r=>!/^(Studio QA |QA draft - )/.test(r.title)).slice(0,3)
+ for(const r of visible){
+ const box=add($('feed'),'article','')
+ if(r.status==='Ready'){let img=add(box,'img','');img.alt='';img.loading='lazy';img.onerror=()=>img.hidden=true;img.src=base(r.id)+'thumbnail.jpg'}
+ add(box,'b',r.title);add(box,'small',r.status==='Ready'?'Ready for review':r.status)
+ if(r.engine==='story3d'&&r.status==='Ready'){act(box,'Open editor',()=>openRoom(r.id))}
+ else if(r.status==='Ready'){act(box,'Watch',()=>review(r));if(r.title!=='The Teaspoon Escape')edit(box,r.id)}
+ else if(r.status.startsWith('Script review'))edit(box,r.id)
+ else if(/^(Failed|Interrupted)/.test(r.status)){if(r.engine!=='story3d')act(box,'Retry',async()=>{await request('/retry/'+r.id,{});await refresh()});if(r.title!=='The Teaspoon Escape')edit(box,r.id)}
+ }
+ if(!visible.length)add($('feed'),'small','Your first video will appear here.')
+}
+async function refresh(){try{let data=await request('/state'),key=JSON.stringify(data);if(last!==key){last=key;items=data;paint()}}catch{$('health').textContent='Reconnecting · run Start Studio.cmd if needed'}}
+$('more').onclick=()=>{all=!all;paint()}
+const fields=['genre','sourceMode','actor','brief','ratio','look','audience','exclude']
+function remember(){localStorage.quickStory=JSON.stringify(Object.fromEntries(fields.map(k=>[k,$(k).value])))}
+const prefs=JSON.parse(localStorage.quickStory||'{}')
+for(const k of fields){if(prefs[k]!=null)$(k).value=prefs[k];$(k).oninput=remember}
+if(!prefs.sourceMode||!$('look').value)$('look').value='story3d'
+function adapt(){
+ const animated=$('look').value==='story3d',script=$('sourceMode').value==='script'
+ $('writer').style.display=animated&&!script?'':'none'
+ $('genre').style.display=animated?'':'none'
+ $('hookChoices').hidden=!animated||!script; $('sourceMode').style.display=animated?'':'none';$('kind').style.display=animated?'none':''
+ $('tip').textContent=animated?(script?'Paste your story. Start dialogue on a new line with the speaker’s name, e.g. Maya: Who’s there?':'Describe the premise and ending. Studio tries three openings, writes toward a reveal, then animates the story.'):'Write an idea or leave blank for trend discovery.'
+ $('help').textContent=animated?'Local cartoon • aim for 175–190 words for 60s, 700–760 for 4 min. Actual runtime follows speech.':'Clip mode requires footage in the editor.'
+ $('create').textContent=animated?'Animate →':'Create →'
+ $('brief').style.height=animated&&script?'195px':''
+}
+$('sourceMode').onchange=$('look').onchange=adapt;adapt()
+async function reopenStory(id){
+ const q=await get(id)
+ const choices=$('hookChoices')
+ choices.replaceChildren()
+ if(q.alternatives?.length){
+   add(choices,'small','Try a different opening')
+   for(const hook of q.alternatives)act(choices,hook,async()=>{
+     const lines=$('brief').value.split('\n')
+     lines[0]=hook+(/[.!?]$/.test(hook)?'':'.')
+     $('brief').value=lines.join('\n');remember()
+   })
+ }
+ say(q.reviewNotes||'')
+ $('screen').close();$('genre').value=q.genre||'';$('brief').value=q.script||q.topic;$('look').value='story3d';$('sourceMode').value=q.script?'script':'idea';$('ratio').value=q.format;$('actor').value=q.voice;adapt();remember();scrollTo(0,0);$('brief').focus()
+}
+$('maker').onsubmit=async e=>{
+ e.preventDefault();let topic=$('brief').value.trim(),p=parentCut
+ if($('look').value==='story3d'){
+ if(busy)return
+ try{busy=true;$('create').disabled=true
+ const job=await request('/animation/story',{topic,genre:$('genre').value||'Auto',writer:$('writer').value,inputMode:$('sourceMode').value,format:$('ratio').value,voice:$('actor').value})
+ say('Queued.');openRoom(job.id);await refresh()
+ }catch(err){say(err.message)}finally{busy=false;$('create').disabled=false}
+ return
+ }
+ try{await queue({topic,discover:!topic,genre:'fiction',structure:$('kind').value,part:p?Number(p.part)+1:1,series:p?.series||p?.title||'',memory:p?[p.memory,p.continuity].join('\n'):'',theme:'night-file',palette:$('look').value,format:$('ratio').value,voice:p?.voice||'bm_fable',roles:p?.roles||'Alex=bm_fable\nMaya=af_nicole',speed:'1.0',effects:'Auto',music:'Drift',nicheBrief:$('audience').value,excludeTopics:$('exclude').value,audienceHint:p?.audienceHint||''})}
+ catch(e){say(e.message)}
+}
+for(const genre of 'Mystery|Suspense|Adventure|Crime|Comedy|Dark comedy|Drama|Family|Romance|Horror|Thriller|Science fiction|Fantasy|Folklore|Historical fiction|Survival|Heist|Satire|Slice of life|Coming of age|Tragedy|Supernatural|Psychological thriller|Whodunit|Twist ending|Inspirational|Action|Western|Sports|Animal adventure|Absurdist|Fairy tale'.split('|'))$('genres').append(new Option(genre,genre))
+$('writer').onchange=()=>{say($('writer').value==='gemini'?'Idea and writing prompts go to Google. Requires GEMINI_API_KEY. Use a free-tier project to avoid charges.':'Writing stays local.')}
+let roomKey='',timer
+$('room').onclose=()=>{roomKey='';clearTimeout(timer);$('monitor').pause()}
+$('exitRoom').onclick=()=>$('room').close()
+async function openRoom(id){
+ clearTimeout(timer);roomKey=id
+ const room=$('room'),video=$('monitor'),info=$('progress')
+ video.pause();$('desk').hidden=true;$('roomTitle').textContent='Editor room';info.textContent='Opening…'
+ if(!room.open)room.showModal()
+ async function read(){
+ try{
+  const m=await request('/cutroom/'+id)
+  if(roomKey!==id)return
+  info.textContent=m.state
+  if(/^(Failed|Interrupted|Script review)/.test(m.state)){
+   act(info,'Open draft',()=>{room.close();return reopenStory(id)})
+   return
+  }
+  if(m.state!=='Ready'){timer=setTimeout(read,2500);return}
+  const q=m.q,beats=m.beats
+  $('roomTitle').textContent=q.title;info.textContent=q.parentCut?'Saved as a new cut.':'Ready for review'
+  $('desk').hidden=false;video.src=base(id)+'video.mp4'
+  $('saveMp4').href=video.src;$('saveZip').href=base(id)+'package.zip'
+  const copy=m.post.caption+'\n\n'+m.post.hashtags
+  $('promo').textContent=copy+'\n\n'+m.post.posting
+  $('sampleHours').onchange=async e=>{
+    try{
+      const f=e.target.files[0];if(!f)return
+      const result=await request('/cutroom/engagement/import',{csv:await f.text()})
+      $('promo').textContent=copy+'\n\n'+result.posting
+      info.textContent='Hours updated locally. Future packages use this suggestion.'
+    }catch(err){info.textContent=err.message}
+  }
+  $('copyPost').onclick=async()=>{await navigator.clipboard.writeText(copy);info.textContent='Copied'}
+  $('editAll').onclick=()=>{room.close();reopenStory(id)}
+  let selected=0,controls={}
+  function pick(i,jump=true){
+    selected=i;const b=beats[i]
+    if(jump){video.pause();video.currentTime=b.start}
+    Array.from($('takes').children).forEach((el,j)=>el.classList.toggle('pick',i===j))
+    $('lineName').textContent='Shot '+(i+1)+' · '+q.speakers[i]+' · '+(b.end-b.start).toFixed(1)+'s'
+    $('dialogue').value=b.text;$('selectors').replaceChildren()
+    for(const [k,label] of Object.entries({voice:'Voice',tone:'Delivery',actor:'On screen',action:'Action',place:'Setting',obj:'Prop',shot:'Camera'})){
+      const list=k==='actor'?q.names:m.options[k],select=add(add($('selectors'),'label',label),'select','')
+      list.forEach((v,n)=>select.append(new Option(v||'None',k==='actor'?n:v)))
+      select.value=k==='voice'?q.cast[i]:k==='tone'?(q.tones?.[i]||'auto'):b[k]
+      controls[k]=select
+    }
+  }
+  $('takes').replaceChildren()
+  beats.forEach((b,i)=>{const btn=add($('takes'),'button',b.start.toFixed(1)+'s  ·  '+q.speakers[i]+'  ·  '+b.text);btn.onclick=()=>pick(i)})
+  pick(q.sceneIndex||0,false)
+  if(q.sceneIndex!=null){$('takes').children[selected].scrollIntoView({block:'nearest'});video.currentTime=beats[selected].start}
+  async function save(redo){
+    const data={index:selected,text:$('dialogue').value,redo}
+    for(const [k,v] of Object.entries(controls))data[k]=k==='actor'?Number(v.value):v.value
+    $('applyCut').disabled=$('retake').disabled=true
+    try{const job=await request('/cutroom/'+id,data);openRoom(job.id)}
+    catch(e){info.textContent=e.message}
+    finally{$('applyCut').disabled=$('retake').disabled=false}
+  }
+  $('applyCut').onclick=()=>save(false);$('retake').onclick=()=>save(true)
+ }catch(e){info.textContent=e.message}
+ }
+ await read()
+}
+
+health();refresh();setInterval(refresh,4000);setInterval(health,30000)
+</script></html>
+

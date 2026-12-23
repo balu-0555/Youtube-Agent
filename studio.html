@@ -1,0 +1,508 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Odd Hour Stories · Studio 4</title>
+<style>
+*{box-sizing:border-box}body{background:#101115;color:#f3f3f5;font:15px/1.5 "Segoe UI",sans-serif;margin:0}header,nav,.row,.between{display:flex;align-items:center;gap:14px}header,.between{justify-content:space-between}header{border-bottom:1px solid #2c2e36;padding:18px 5%;background:#15161b}b{font-size:18px;letter-spacing:-.6px}i{display:inline-grid;place-items:center;background:#c2b0ff;width:34px;height:34px;border-radius:10px;color:#221934;margin-right:10px;font-style:normal}main{max-width:1240px;margin:auto;padding:35px 4%}h1{font-size:34px;letter-spacing:-1.3px;margin:0}h2{font-size:18px;letter-spacing:-.3px;margin:0 0 16px}p,small,.hint{color:#a9acb9;margin:4px 0 18px}small{font-size:13px}button,select,input,textarea,a{font:inherit;color:inherit;border-radius:9px;border:1px solid #393b46;background:#121318;padding:11px 14px}button,a{cursor:pointer;font-weight:600;text-decoration:none;font-size:14px;display:inline-block}button:hover,a:hover{border-color:#baa4ff}button:disabled{opacity:.5;cursor:wait}button.active,.cta{background:#c3afff;color:#211835;border-color:transparent}nav{gap:6px;margin:22px 0}nav button{background:transparent;color:#bbbcc7;border:0}section,aside{background:#1b1c23;border:1px solid #30313a;padding:24px;border-radius:18px}article{display:grid;grid-template-columns:1.45fr 1fr;gap:22px;align-items:start}label{display:block;font-size:13px;font-weight:600;color:#d7d7df;margin:14px 0 6px}input,textarea,select{width:100%;min-width:0;font-size:14px;outline-color:#bda4ff}textarea{resize:vertical;line-height:1.65}.row>*{flex:1;min-width:0}.cta{width:100%;margin-top:18px}.pill{font-size:13px;color:#91e4c3;background:#16332c;padding:6px 12px;border-radius:20px}#screen{position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#282047,#0b1024 70%);border-radius:12px;text-align:center;padding:25px 0}svg{width:80%;max-height:260px}#headline{font-size:23px;letter-spacing:-.7px;line-height:1.2;max-width:85%;margin:10px auto 25px;font-weight:700;overflow-wrap:anywhere}#summary{margin:17px 0}.hint{font-size:13px;margin:12px 0 0}.job{padding:15px 0;border-top:1px solid #34353e;overflow-wrap:anywhere}.job button{margin:8px 0}video{display:block;width:100%;max-height:460px;margin:14px 0;background:#090a10}a{margin:4px 3px 0 0}#notice{color:#ffd395;white-space:pre-wrap}#recent{margin-top:22px} [hidden]{display:none!important}@media(max-width:790px){article{grid-template-columns:1fr}section,aside{padding:16px}.row{flex-wrap:wrap}.row>*{min-width:115px}header{padding:14px}nav button{padding:10px}h1{font-size:28px}}
+
+input[type=checkbox]{width:auto;accent-color:#bba6ff}
+.scene{padding:14px 0;border-top:1px solid #383b48;overflow-wrap:anywhere}
+.scene img{width:100%;max-height:230px;object-fit:contain;background:#101116;margin:10px auto}
+.scene small{display:block;margin:9px 0}
+#sources{max-height:320px;overflow:auto}
+#sources details{margin:10px 0;color:#bbbfd3}
+#sources summary{cursor:pointer;color:#d8c9ff}
+#distribution{margin-bottom:18px}
+button{margin-right:4px}
+
+nav{flex-wrap:wrap}#styles{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:15px 0 26px}
+#styles button{position:relative;overflow:hidden;text-align:left;margin:0;height:142px;padding:0;display:flex;align-items:end;background-size:cover;background-position:center 38%}
+#styles span{width:100%;background:linear-gradient(transparent,#090d1a 78%);padding:44px 8px 12px}
+#styles .chosen{outline:2px solid #b5a1ff;color:#cbbaff}
+#radar{margin:12px 0}#radar h2{margin-top:20px}#radar button{margin:8px 5px 8px 0}
+.signals{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(232px,1fr))}
+.signals>div{padding:15px;border:1px solid #373a45;background:#12151c;border-radius:12px;overflow-wrap:anywhere}
+.signals strong{display:block;color:#9de8cf;margin-bottom:6px}
+.signals small{display:block;margin:4px 0 8px}
+#still{display:block;max-width:100%;max-height:390px;margin:10px auto}audio{width:100%}
+#styleNote{margin:10px 0;color:#a3ecd6}#direction{margin:20px 0}
+#direction button{margin:7px 4px 0 0}#screen{background-repeat:no-repeat}
+@media(max-width:730px){#styles{grid-template-columns:repeat(3,1fr)}#styles button{height:115px}}
+#producer button,#creative button{margin:6px 4px 6px 0}#producer details{border-top:1px solid #32384b;padding:10px 0}#producer summary{cursor:pointer;color:#dddaff}#producer .row>div{min-width:0;flex:1}#producer #castIds{overflow-wrap:anywhere;font-size:12px;color:#a6aec0}#producer #progress,#why,#reviewNotes{color:#aff0d9;line-height:1.55;margin-top:8px}#openings button,#signalList button{text-align:left;white-space:normal}#producer input{box-sizing:border-box}nav{flex-wrap:wrap}#producer,#creative{min-width:0;overflow-wrap:anywhere}#signalList{scrollbar-width:thin}#creative{padding:12px 0}#producer input[type=number]{min-width:42px}#producer .cta{white-space:normal}
+</style>
+<header><b><i>▶</i>Odd Hour Stories <span style="color:#999baa;font-weight:400"> / Studio</span></b><span class=pill id=health>● Checking models</span></header>
+<main><h1>Production studio 4</h1><p>Local AI production   /   Stories, clips and distribution</p>
+<nav><a href="/" style="color:inherit">← Home</a><button class=active id=compose>New video</button><button id=radarTab>Niche lab</button><button id=cut>Auto clip</button><button id=library>Exports</button><button id=publishTab>Distribution</button><a href="http://127.0.0.1:8770/casting" target="_blank" style="color:inherit;padding:10px">Voice casting</a><a href="http://127.0.0.1:8770/room" style="color:inherit;padding:10px">Floor 13 archive</a></nav>
+<a href="/animation/tunnel" target="_blank">Watch 15s animation pilot</a><div id=styles></div>
+<section id=radar hidden>
+<h2>What does your audience come back for?</h2>
+<p>Import an English YouTube Studio video table. Include Video title, Views, Watch time (hours), Average percentage viewed (%) and Subscribers. Add a Niche column to override title matching. Export different formats separately or include Content type.</p>
+<input id=channelCSV type=file accept=".csv"><button id=importCSV>Analyze my channel locally</button>
+<p id=audience>No channel report loaded. Public interest alone cannot tell us what your viewers like.</p>
+<div class=signals id=groups></div>
+<h2>Public YouTube signals</h2>
+<p>Optional lookup. Leave the handle blank for the Science & Technology chart, or enter a channel to compare up to 50 recent uploads by average views per day. Requires a YouTube Data API key. This does not reveal private retention.</p>
+<div class=row><input id=ykey type=password autocomplete=off placeholder="YouTube Data API key"><input id=handle placeholder="@channel (optional)"><select id=region><option>US</option><option>GB</option><option>IN</option><option>AU</option><option>CA</option></select></div>
+<button id=ytlookup>Check YouTube</button><div class=signals id=youtubes></div>
+<h2>What’s rising now?</h2><p>Compare 7 days of English Wikipedia readership with the prior week. The interest index blends volume and growth using YouTube Niche Finder. It is a research lead, independent of channel performance.</p>
+<input id=seeds placeholder="Optional Wikipedia article titles, separated by commas"><button id=rescan>Refresh live sources</button><p id=period></p><div class=signals id=ranking></div>
+<h2>Google Trends by region</h2><p>Latest search topics from five country feeds. Check the news context before selecting an idea.</p>
+<select id=country><option>US</option><option>GB</option><option>IN</option><option>AU</option><option>CA</option></select><div id=trends></div></section>
+<div id=notice role=status></div>
+<section id=distribution hidden>
+<h2>Distribution & analytics</h2>
+<p>Optional Upload-Post connection · Only confirmed sends share the video and copy with this provider. Connect accounts at <a href="https://www.upload-post.com/" target="_blank" rel="noopener">Upload-Post</a>. Check your remaining quota first.</p>
+<div class=row><div><label for=profile>Profile username</label><input id=profile></div><div><label for=secret>API key · this page only</label><input id=secret type=password autocomplete=off></div></div>
+<button id=metrics style="margin:15px 0">Fetch account analytics</button>
+<label for=receipt>Schedule job ID or upload request ID</label>
+<div class=row><input id=receipt><select id=kind><option>job_id</option><option>request_id</option></select><button id=lookup>Check status</button></div>
+<div class=row id=numbers style="flex-wrap:wrap"></div><pre id=report style="max-height:360px;overflow:auto;white-space:pre-wrap"></pre>
+<div id=delivery hidden>
+<video controls id=review></video><label for=pubTitle>Public title</label><input id=pubTitle maxlength=100>
+<label for=caption>Social caption and YouTube description · check credits</label><textarea id=caption rows=7></textarea>
+<div class=row><label><input type=checkbox id=youtube> YouTube</label><label><input type=checkbox id=instagram> Instagram</label><label><input type=checkbox id=tiktok> TikTok</label></div>
+<label><input type=checkbox checked id=synthetic> AI disclosure</label>
+<label for=when>Schedule in your local time · blank sends immediately</label><input id=when type=datetime-local>
+<label><input type=checkbox id=watched> I watched this exact video and approve it for distribution.</label><button id=send class=cta>Review public delivery</button></div>
+<p id=choose>Choose a ready video from the queue below with “Prepare post”.</p></section><article><section id=editor><div id="producer" style="background:#161d2c;padding:16px;border-radius:14px;margin:12px 0">
+<h2>Producer</h2><small>Discover → write → direct → review</small>
+<div class=row><div><label>Story type</label><select id=genre><option value=fiction>Original fiction</option><option value=facts>Factual explainer</option></select></div><div><label>Structure</label><select id=structure><option>Standalone</option><option>Serial</option></select></div><div><label>Part</label><input id=part type=number min=1 value=1></div></div>
+<label>Audience and niche</label><input id=nicheBrief value="Global English audience · suspense, impossible choices and short mysteries">
+<label for=excludeTopics>Skip topics · comma separated</label><input id=excludeTopics value="moon, lunar" placeholder="Topics to avoid during discovery">
+<button id=signals>Scan trends</button> <button id=pick>Suggest story angle</button>
+<div id=signalList style="max-height:210px;overflow:auto"></div><p id=why></p>
+<details><summary>Learn from my audience</summary><p>Import a YouTube Studio CSV locally. Include Video title and Stayed to watch (%) or Average percentage viewed (%). Add Hook type to compare your actual opening styles.</p><input id=audFile type=file accept=".csv"><button id=learn>Compare retention</button><textarea id=audienceHint rows=3 placeholder="Audience findings or creative preferences"></textarea></details>
+<details><summary>Projects and series memory</summary>
+<select id=shelf></select><button id=restore>Open saved draft</button>
+<label>Project or series name</label><input id=series maxlength=80 placeholder="Name this project">
+<label>Private continuity notes</label><textarea id=memory rows=4></textarea>
+<label>Current episode recap · edit before continuing</label><textarea id=continuity rows=3></textarea>
+<button id=storeProject>Save draft</button> <button id=nextPart>Save and start next part</button></details>
+<div class=row><div><label>Performance</label><select id=directionSetting><option>Auto</option><option>Classic</option></select></div><div><label>Earshot</label><select id=effects><option>Auto</option><option>Off</option></select></div></div>
+<details><summary>Cast and timing overrides</summary>
+<label>One character per line · Name=voice_id</label><textarea id=roles rows=2>Alex=bm_fable
+Maya=af_nicole</textarea>
+<small>Start a dialogue line with Maya: or another assigned name. For finer control try [Hushed, 0.2, rain] Maya: Who's there? Use Natural, Confiding, Urgent, Hushed or Stunned. Effects include rain, buzz, knock, answer, bell, pulse, hit, hum, slide and off. Pauses are seconds. Narrator uses the Kokoro voice menu.</small><div id=castIds></div></details>
+<button id=fromBrief>Draft my brief and render for review</button><button id=autoCut class=cta>Find a story and render for review</button>
+<small>Both create a new script and shots in Exports. Discovery is for fiction. Keep Studio running. Use Render video for your exact edits. Nothing posts automatically.</small>
+<div id=progress role=status></div></div>
+
+<div class=between><h2>Story brief</h2><small id=saved>Local draft</small></div>
+<textarea id=topic rows=3 aria-label="Topic and verified facts">Why does the Moon change shape? Sunlight illuminates half the Moon. As the Moon orbits Earth, our view of that half changes.</textarea>
+<button id=find>Search sources</button><button id=example>Load Moon demo</button><button id=traffic>Load traffic demo</button><div id=sources></div><small>Search sends the topic to Wikipedia or NASA. Storyboards send image keywords to Openverse.</small><div class=row><div><label for=model>Writing model</label><select id=model></select></div><div><label for=format>Format</label><select id=format><option value=Short>Short · 9:16</option><option value=Wide>Wide · 16:9</option></select></div></div>
+<button id=draft style="margin-top:16px;color:#cbbaff">✦ Generate draft</button>
+<div class=hint>Replaces the title, script and description. Check facts before rendering.</div>
+<label for=title>Video title</label><input id=title value="Why does the Moon change shape?" maxlength=100>
+<label for=script>Voiceover · one scene per line</label><textarea id=script rows=7>Why does the Moon seem to change shape?
+Sunlight illuminates half of the Moon.
+As the Moon orbits Earth, our viewing angle changes.
+We see different portions of that bright half.
+That's what creates the phases of the Moon.</textarea>
+<div id="creative"><label>Alternate openings · select to replace line one</label><div id=openings></div>
+<label>Editor notes</label><textarea rows=2 id=revision placeholder="Make the reveal earlier, shorten the dialogue, change the ending…"></textarea>
+<button id=revise>Suggest rewrite</button> <button id=storyCheck>Review story and sound plan</button>
+<div id=reviewNotes style="white-space:pre-wrap;max-height:260px;overflow:auto"></div>
+<div id=proposal hidden><textarea id=proposed rows=7></textarea><button id=acceptRewrite>Apply suggestion</button> <button id=discardRewrite>Discard</button></div></div>
+<label for=description>Description</label><textarea id=description rows=2>See how our changing view of the sunlit Moon creates its phases.</textarea>
+</section>
+<section id=clip hidden><h2>Find a highlight</h2><p>Choose a video you own. Whisper transcribes speech locally. The studio selects up to 45 seconds using questions and word variety, keeps the full frame and exports separate subtitles.</p><input type=file id=file accept="video/*"><label for=asr>Transcription model</label><select id=asr></select><button class=cta id=extract>Extract vertical clip</button><p>Maximum 500 MB. Review the cut before sharing.</p></section>
+<aside id=settings><div class=between><h2>Visual direction</h2><small id=ratio>9:16</small></div>
+<div id=screen><svg viewBox="0 0 320 245" id=art></svg><div id=headline></div></div>
+<div class=between id=summary></div>
+<label for=palette>Illustration style</label><select id=palette><option value=motion>Video clips · 3-shot plan</option><option value=film>Cinematic noir</option><option value=etching>Ink &amp; ember</option><option value=pastel>Watercolor</option><option value=legacy>Legacy backgrounds</option></select><select id=theme><optgroup label="Faceless Shorts"><option value=night-file>Night File 3D</option><option value=deep-dive>Deep Dive 3D</option><option value=paper-atlas>Paper Atlas</option><option value=inside-out>Inside Out</option><option value=stick-story>Stick Story</option><option value=tall-tale>Tall Tale 3D</option></optgroup><option value=Storyboard>Photo storyboard</option><option value=Traffic>Traffic wave · simulation</option><option value=Lunar selected>Moon phases · NASA</option><option>Orbit</option><option>Signal</option></select>
+<div class=row><div><label for=voice>Kokoro voice</label><select id=voice><option>Storyteller</option><option>Velvet</option><option>Spark</option><option>Bright</option><option value=am_puck>Puck</option><option value=bm_fable>Fable</option><option value=bm_george>George</option><option value=bf_emma>Emma</option><option value=af_heart>Heart</option><option value=af_bella>Bella</option><option value=am_michael>Michael</option><option value=am_echo>Echo</option></select></div><div><label for=speed>Pace</label><select id=speed><option>0.9</option><option selected>1.0</option><option>1.15</option></select></div></div>
+<div id=styleNote></div><div id=direction>
+<label for=sceneLine>Direct a shot</label><select id=sceneLine></select>
+<label for=mode>Scene choice</label><select id=mode></select>
+<label>Upload footage or image · center crop · clip audio muted</label><input type=file accept="video/mp4,video/webm,video/quicktime,image/png,image/jpeg,image/webp" id=shotUpload><button id=useShot>Use for this shot</button><input id=shotNote placeholder="Describe your preferred shot"><button id=suggestShot>Suggest visual</button><div id=shotReason></div><button id=previewFrame>Preview frame</button><button id=listen>Hear this line</button>
+<img id=still hidden alt="Frame preview"><audio id=demoVoice controls hidden></audio>
+<small>Each line gets a scene. Choose a specific shot if Auto misses your subject. New styles include highlighted subtitles timed from the narration. Paper Atlas geography is illustrative.</small></div>
+<label for=hook>Thumbnail headline</label><input id=hook placeholder="Defaults to video title" maxlength=65>
+<label for=music>Original score and scene cues</label><select id=music><option>Drift</option><option>Pulse</option><option>Off</option></select>
+<button class=cta id=check style="background:#293547;color:#a7efde">Check evidence & plan scenes</button>
+<p style="font-size:13px">Review each claim and image. Photos use CC0 or public domain search filters. Confirm usage at the source.</p><div id=scenes></div><button id=render class=cta>▶ Render video</button><div class=hint>Includes cover, audio, captions and upload copy. Nothing is published automatically.</div></aside>
+</article>
+<section id=recent><h2>Production queue</h2><div id=jobs></div><div id=player></div></section></main>
+<script>
+const $=s=>document.getElementById(s), fields='palette topic title script description format theme speed voice hook music genre structure part series memory continuity roles effects directionSetting audienceHint nicheBrief'.split(' ')
+const values=()=>Object.fromEntries(fields.map(k=>[k,$(k).value]))
+const looks={'night-file':['Night File 3D','Mystery • dark scenes and evidence boards','Storyteller','caseWall corridor houseNight'],'deep-dive':['Deep Dive 3D','Science • perspective, space and optical puzzles','Spark',''],'paper-atlas':['Paper Atlas','Illustrated maps and sea voyages','Storyteller','map harbor'],'inside-out':['Inside Out','Body cutaways and flat illustration','Bright','room xray heart stomach'],'stick-story':['Stick Story','Everyday challenges in illustrated rooms','Spark','livingRoom hallway kitchen'],'tall-tale':['Tall Tale 3D','Cartoon characters over a moving 3D setting','Bright','']}
+let artNotes={},shotKeys={},plan=[],refs=[],selected='',story={}
+for(let [id,meta] of Object.entries(looks)){
+let b=node($('styles'),'button','');b.style.backgroundImage='url(/style/'+id+')';b.dataset.style=id;node(b,'span',meta[0]);b.onclick=()=>{$('theme').value=id;$('theme').dispatchEvent(new Event('input'))}}
+function fill(o){$('shotNote').value=o.artNotes?.[0]||'';artNotes=o.artNotes||{};shotKeys=o.shotKeys||{};$('palette').value=o.palette||(o.script?'legacy':'motion');$('why').textContent=o.signalNote||'';$('proposal').hidden=true;$('reviewNotes').textContent=o.reviewNotes||'';$('openings').replaceChildren();story=o.story||{};plan=o.plan||[];refs=[];$('sources').replaceChildren();$('scenes').replaceChildren();for(let k of fields)if(o[k]!=null)$(k).value=o[k];displayHooks(o.alternatives||[]);update()}
+function showMode(){
+let id=$('theme').value,meta=looks[id]
+if(!meta)return
+let list=['auto',...meta[3].split(' ').filter(Boolean)]
+if(['night-file','deep-dive','tall-tale'].includes(id))list.push(...'hero near back far zoom reveal split city high test match rails guide space close moon'.split(' '))
+if($('palette').value!=='legacy')list=['auto']
+$('mode').replaceChildren(...list.map(s=>new Option(s,s)));const artId=story[$('sceneLine').value];if(artId?.startsWith('clip-'))$('mode').add(new Option('Video clip',artId));if(/^(paint|plate)-/.test(artId))$('mode').add(new Option('Illustrated shot',artId));if(artId?.startsWith('local-'))$('mode').add(new Option('My uploaded image',artId));$('mode').value=story[$('sceneLine').value]||'auto';$('still').hidden=$('demoVoice').hidden=true
+}
+function update(){
+let custom=$('palette').value!=='legacy'
+$('theme').style.display=$('styles').style.display=custom?'none':''
+if(custom)$('theme').value='night-file'
+$('suggestShot').textContent=custom?'Apply & preview':'Suggest visual'
+let q=values(),n=q.script.trim().split(/\s+/).filter(Boolean).length
+$('headline').textContent=q.title
+$('ratio').textContent=q.format=='Short'?'720 × 1280':'1280 × 720'
+$('summary').textContent=q.script.split('\n').filter(s=>s.trim()).length+' scenes   ·   '+n+' words   ·   ~'+Math.ceil(n/2.5/q.speed)+' sec'
+$('art').innerHTML=q.theme=='Orbit'||q.theme=='Traffic'?'<g fill="none" stroke="#585577"><circle cx="160" cy="122" r="110"/><circle cx="160" cy="122" r="78"/><circle cx="160" cy="122" r="49"/></g><circle cx="160" cy="122" r="26" fill="#ffc57a"/><circle cx="209" cy="122" r="6" fill="#80ead8"/><circle cx="105" cy="67" r="14" fill="#ab91ff"/><circle cx="232" cy="205" r="10" fill="#ff9472"/>':Array.from({length:48},(_,j)=>{let h=8+70*Math.sin(j/48*Math.PI)*(.6+.4*Math.sin(j*.35));return '<rect rx="2" x="'+(16+j*6)+'" y="'+(122-h)+'" width="4" height="'+2*h+'" fill="'+(j<24?'#80ead8':'#b79aff')+'"/>'}).join('')
+$('art').style.display=['Lunar','Storyboard'].includes(q.theme)?'none':'block'
+$('screen').style.backgroundImage=q.theme=='Lunar'?'linear-gradient(transparent 50%,#070e1c),url(/media/example/thumbnail.jpg)':q.theme=='Storyboard'&&plan[0]?.photo?'linear-gradient(transparent 20%,#070e1c),url(/asset/'+plan[0].photo.id+')':''
+$('screen').style.backgroundSize='cover';$('screen').style.backgroundPosition='right center'
+$('headline').style.marginTop=$('art').style.display=='none'?'200px':'10px'
+const meta=looks[q.theme];$('direction').hidden=!meta
+$('styleNote').textContent=meta?meta[1]:'Legacy template • use the original Kokoro voices.'
+for(let b of $('styles').children)b.classList.toggle('chosen',b.dataset.style===q.theme)
+if(meta){
+$('screen').style.backgroundImage='linear-gradient(transparent 30%,#070e1c),url(/style/'+q.theme+')';$('art').style.display='none';$('screen').style.backgroundPosition='center 36%';$('headline').style.marginTop='184px'
+let i=$('sceneLine').selectedIndex
+$('sceneLine').replaceChildren(...q.script.split('\n').map(x=>x.trim()).filter(Boolean).map((v,i)=>new Option((i+1)+' · '+v,i)))
+if(i>=0&&i<$('sceneLine').length)$('sceneLine').selectedIndex=i
+if(custom){
+$('screen').style.backgroundImage='linear-gradient(165deg,#273e4b,#0b101b)'
+$('styleNote').textContent='Local illustration for each line. Select a line to preview or direct its artwork. First render can take several minutes.'
+}
+if(q.palette==='motion'){
+$('styleNote').textContent='One video per line. Copy the prompt to your video tool, then attach its MP4. Use 6–8 second takes.'
+$('suggestShot').textContent='Copy video prompt'
+}
+showMode()
+}else if(['Storyteller','Spark','Bright','Velvet'].includes(q.voice))$('voice').value='af_heart'
+localStorage.setItem('studio-v3',JSON.stringify({...values(),artNotes,shotKeys,plan,story,alternatives:Array.from($('openings').children,b=>b.textContent),signalNote:$('why').textContent,reviewNotes:$('reviewNotes').textContent}));$('saved').textContent='Saved locally'
+}
+fill(JSON.parse(localStorage.getItem('studio-v3')||'{"theme":"night-file","voice":"bm_fable","title":"","topic":"","script":"","description":""}'));paint()
+fields.forEach(k=>$(k).oninput=()=>{if(k==='script'){const current=$('script').value.split('\n').map(x=>x.trim()).filter(Boolean);const before=Array.from($('sceneLine').options,x=>x.text.replace(/^\d+ · /,''));for(const i of Object.keys(artNotes))if(current[i]!==before[i])delete artNotes[i];$('shotNote').value=artNotes[$('sceneLine').value]||''}if(k==='palette'&&$('palette').value==='legacy')story=Object.fromEntries(Object.entries(story).filter(([i,x])=>x.startsWith('local-')));if(k==='theme')story=Object.fromEntries(Object.entries(story).filter(([i,x])=>x.startsWith('local-')));if(['topic','theme','script'].includes(k)){plan=[];$('scenes').replaceChildren();if(k==='topic'){refs=[];$('sources').replaceChildren()}}update()})
+function tab(k){$('styles').hidden=k!='compose';$('radar').hidden=k!='radarTab';$('radarTab').classList.toggle('active',k=='radarTab');$('recent').hidden=k=='radarTab';$('distribution').hidden=k!='publishTab';$('publishTab').classList.toggle('active',k=='publishTab');for(let t of ['compose','cut','library'])$(t).classList.toggle('active',k==t)
+$('editor').hidden=$('settings').hidden=k!='compose';$('clip').hidden=k!='cut';$('notice').textContent=''}
+for(let t of ['compose','cut','library','publishTab','radarTab'])$(t).onclick=()=>tab(t)
+async function api(url,data){
+ if(data&&['/producer/check','/producer/write','/producer/visual','/producer/pick'].includes(url)){
+  const task=await api('/producer/start/'+url.split('/').pop(),data)
+  while(true){
+   await new Promise(done=>setTimeout(done,1500))
+   const response=await api('/producer/task/'+task.job)
+   if(response.error)throw Error(response.error)
+   if(response.result)return response.result
+  }
+ }
+let form=data instanceof FormData
+let r=await fetch(url,data?{method:'POST',headers:url=='/social'?{'X-Studio':'1','Content-Type':'application/json','X-Publish-Key':$('secret').value}:form?{'X-Studio':'1'}:{'X-Studio':'1','Content-Type':'application/json'},body:form?data:JSON.stringify(data)}:{})
+let j=await r.json().catch(()=>({error:'Request failed ('+r.status+')'}))
+if(!r.ok)throw Error(j.error);return j}
+async function action(b,fn){let old=b.textContent;b.disabled=true;b.textContent='Working…';$('notice').textContent=''
+try{await fn()}catch(e){$('notice').textContent=e.message;scrollTo(0,0)}finally{b.textContent=old;b.disabled=false}}
+async function inventory(){
+let m=await api('/models')
+$('health').textContent=m.llm.length?'● Ollama online':'● Ollama offline'
+for(let [k,opts] of [['model',m.llm],['asr',m.asr]]){let v=$(k).value;$(k).replaceChildren(...opts.map(s=>new Option(s,s)));if(opts.includes(v))$(k).value=v;else if(opts.includes('qwen2.5:3b'))$(k).value='qwen2.5:3b'}
+}
+inventory();setInterval(inventory,30000)
+$('draft').onclick=e=>action(e.target,async()=>{if(looks[$('theme').value])return writeEpisode();let orig=values(),r=await api('/draft',{...orig,sources:refs.map(x=>x.text).join(' '),model:$('model').value});if(JSON.stringify(orig)!=JSON.stringify(values())&&!confirm('Replace edits made while generating?'))return;story={};$('script').value=r.lines.join('\n');$('title').value=r.title;$('description').value=r.description;plan=[];$('scenes').replaceChildren();update();$('notice').textContent='AI draft ready. Check the explanation against your sources.'})
+async function submit(data){await api('/make',data);report('Queued for review in Exports.');tab('library');await refresh();$('recent').scrollIntoView()}
+$('render').onclick=e=>action(e.target,()=>submit({...payload(),plan}))
+$('extract').onclick=e=>action(e.target,()=>{if(!$('file').files.length)throw Error('Choose a video first.');let f=new FormData();f.append('file',$('file').files[0]);f.append('asr',$('asr').value);return submit(f)})
+let last=''
+async function refresh(){let rows=await api('/state'),key=JSON.stringify(rows);if(last===key)return;last=key
+$('jobs').textContent=rows.length?'':'No exports yet. Render your first video to get started.'
+for(let r of rows){let el=document.createElement('div');el.className='job';el.textContent=r.title+'  ·  '+r.status
+if(r.status.startsWith('Script review required')){
+ let fix=node(el,'button','Review and edit draft')
+ fix.onclick=()=>action(fix,async()=>{let o=await api('/media/'+r.id+'/project.json');fill(o);paint();tab('compose');$('script').scrollIntoView()})
+}
+if(r.status=='Ready'){let base='/media/'+r.id+'/',b=document.createElement('button');b.textContent='Review & download';el.append(document.createElement('br'),b)
+b.onclick=()=>{let p=$('player');p.replaceChildren();let v=document.createElement('video');v.controls=true;v.src=base+'video.mp4';p.append(v);for(let f of ['package.zip','video.mp4','cover.png','captions.srt','upload.txt']){let a=document.createElement('a');a.href=base+f;a.download=f;a.textContent=f;p.append(a)}
+fetch(base+'thumbnail.jpg',{method:'HEAD'}).then(res=>{if(res.ok&&v.isConnected)for(let file of ['thumbnail.jpg','credits.txt','instagram.txt','youtube.txt','tiktok.txt']){let a=document.createElement('a');a.href=base+file;a.download=file;a.textContent=file;p.append(a)}});p.scrollIntoView({behavior:'smooth'})}
+if(r.id&&r.status==='Ready'){let notes=node(el,'details','');node(notes,'summary','Production notes');notes.ontoggle=async()=>{if(notes.open&&notes.children.length===1){let o=await api(base+'project.json');node(notes,'pre',[o.signalNote,o.reviewNotes].filter(Boolean).join('\n')||'No automatic notes for this export.').style.whiteSpace='pre-wrap'}}}
+let edit=document.createElement('button');edit.textContent='Edit as new cut';edit.onclick=async()=>{let o=await api(base+'project.json');if(!o.directionSetting){o.directionSetting=o.direction==='Auto'?'Auto':'Classic';o.memory='';o.series='';o.continuity='';o.part=1;o.structure='Standalone'}if(!o.script){o.script=(await (await fetch(base+'upload.txt')).text()).split('\n').slice(1).join(' ').replace(/([.!?]) /g,'$1\n');o.description='';o.topic=o.title}fill(o);paint();tab('compose');scrollTo(0,0)};el.append(edit)
+let prep=document.createElement('button');prep.textContent='Prepare post';prep.onclick=()=>action(prep,async()=>{let o=await api(base+'project.json');selected=r.id;$('watched').checked=false;$('review').src=base+'video.mp4';$('pubTitle').value=o.title;let copy=await fetch(base+'youtube.txt');$('caption').value=copy.ok?(await copy.text()).split('\n').slice(2).join('\n').trim():o.description||'';for(let k of ['youtube','instagram','tiktok'])$(k).checked=false;$('delivery').hidden=false;$('choose').hidden=true;tab('publishTab');scrollTo(0,0)});el.append(prep);prep.dataset.post=r.id}
+$('jobs').append(el)}}
+refresh();setInterval(refresh,2500)
+
+function node(parent,tag,msg){let a=document.createElement(tag);a.textContent=msg;parent.append(a);return a}
+function link(parent,url,label){if(url?.startsWith('https://')){let a=node(parent,'a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer'}}
+async function sources(){
+let topic=$('topic').value,r=await api('/research',{topic});if(topic!=$('topic').value)throw Error('Topic changed. Search again.')
+refs=r;let div=$('sources');div.replaceChildren()
+for(let doc of refs){let details=node(div,'details','');node(details,'summary',doc.title);node(details,'p',doc.text);link(details,doc.url,'Read source')}
+}
+$('find').onclick=e=>action(e.target,sources)
+$('example').onclick=()=>{fill({topic:'Why does the Moon change shape?',title:'Why the Moon changes shape',description:'Follow sunlight from a thin crescent to a full Moon.',format:'Short',theme:'Lunar',voice:'af_heart',speed:'1.0',hook:'Why it changes',music:'Drift',script:'How does a crescent turn into a full Moon?\nThe Sun always lights up half of the Moon.\nAs the Moon orbits Earth, our viewing angle changes.\nAt first quarter, we see half of the bright side.\nAt full Moon, the sunlit side faces us.\nThe Moon stays round. Only our view changes.'})}
+$('traffic').onclick=()=>fill({topic:'Traffic congestion',title:'Why a traffic jam moves backward',description:'Watch the highlighted car travel forward as the group of slow cars moves the other way. An illustrative traffic wave simulation.',format:'Short',theme:'Traffic',voice:'am_michael',speed:'1.0',hook:'A backward traffic jam?',music:'Pulse',script:'Watch the yellow car. It moves clockwise.\nNow look at the red brake lights.\nWhen one car slows down, the driver behind slows down too.\nThen the next driver brakes a little farther back.\nThe cars move forward, but the slowdown travels backward.'})
+function words(s){return new Set(s.toLowerCase().match(/[a-z0-9]+/g)?.filter(w=>!['this','that','what','with','from','moon','other','into','when','does','the','and','are','our','how','for'].includes(w)&&w.length>=3).map(w=>w.replace(/(ing|es|s)$/,'')))}
+function checkRow(v){
+let terms=words(v.line),best=0,match=null
+for(let ref of refs)for(let part of ref.text.split(/(?<=[.!?]) +/)){
+let a=words(part),same=[...terms].filter(w=>a.has(w)).length
+let score=same/Math.max(2,terms.size)+Number(part===v.quote)*.04
+if(same>=2&&score>best){best=score;match={quote:part,url:ref.url}}}
+v.quote=best>=.4?match.quote:'';v.url=best>=.4?match.url:''
+}
+function paint(){
+let box=$('scenes');box.replaceChildren()
+plan.forEach((v,i)=>{let el=node(box,'div','');el.className='scene';node(el,'strong',(i+1)+' · '+v.line);node(el,'small',v.quote?'Possible evidence • '+v.quote:'Needs review • No close supporting passage found.');link(el,v.url,'Open reference')
+if($('theme').value=='Storyboard'){
+if(v.photo){let img=node(el,'img','');img.src='/asset/'+v.photo.id;img.alt=v.photo.title;link(el,v.photo.url,(v.photo.license+' · '+v.photo.title).slice(0,90))}
+let t=node(el,'input','');t.value=v.term;let b=node(el,'button','Replace image');b.onclick=()=>action(b,async()=>{let pic=await api('/photo',{term:t.value});if(!pic)throw Error('No image found. Try another concrete subject.');v.term=t.value;v.photo=pic;paint();update()})}})
+}
+$('check').onclick=e=>action(e.target,async()=>{let q=values();if(!refs.length)await sources();let result=await api('/analyze',{...q,model:$('model').value});if(JSON.stringify(q)!=JSON.stringify(values()))throw Error('Draft changed. Check again.');if(q.theme==='Storyboard'){
+let seen=new Set()
+for(let v of result){
+if(!v.photo||seen.has(v.photo.id)){
+let focus=v.line.toLowerCase().match(/brak\w*|traffic jam|highway|traffic light|cars|traffic|road/g)||[]
+let tokens=v.line.toLowerCase().match(/[a-z]{4,}/g)||[]
+let attempts=[...new Set([focus.some(x=>x.startsWith('brak'))?'car brake lights':focus.includes('traffic jam')?'traffic jam':tokens.slice(-3).join(' '),v.label,tokens.slice(0,3).join(' ')])]
+v.photo=null
+for(let term of attempts.filter(Boolean)){
+let alt=await api('/photo',{term})
+if(alt&&!seen.has(alt.id)){v.photo=alt;v.term=term;break}
+}}
+if(v.photo)seen.add(v.photo.id)
+}
+}
+if(JSON.stringify(q)!=JSON.stringify(values()))throw Error('Draft changed. Check again.')
+plan=result;plan.forEach(checkRow);paint();update();$('scenes').scrollIntoView()})
+async function social(data){
+let result=await api('/social',{...data,profile:$('profile').value})
+$('numbers').replaceChildren()
+if(data.action==='metrics'){
+let count=0
+function visit(o,path=[]){if(!o||typeof o!='object'||count>=8)return
+for(let [k,v] of Object.entries(o)){
+if(count<8&&typeof v==='number'&&/follower|subscriber|view|impression|like|engagement|reach/i.test(k)){
+let box=node($('numbers'),'section','');node(box,'small',[...path.slice(-1),k].join(' • '));node(box,'h2',v.toLocaleString());count++}
+else if(typeof v==='object'&&!Array.isArray(v))visit(v,[...path,k])}}
+visit(result)}
+$('report').textContent=JSON.stringify(result,null,2);for(let k of ['job_id','request_id'])if(result[k]){$('kind').value=k;$('receipt').value=result[k];break}
+$('report').scrollIntoView()}
+$('metrics').onclick=e=>action(e.target,()=>social({action:'metrics'}))
+$('lookup').onclick=e=>action(e.target,()=>social({action:'status',[$('kind').value]:$('receipt').value}))
+$('send').onclick=e=>action(e.target,async()=>{
+if(!$('watched').checked)throw Error('Watch the selected cut and mark it reviewed first.');await api('/producer/review',{id:selected,reviewed:true});let targets=['youtube','instagram','tiktok'].filter(k=>$(k).checked)
+if(!targets.length)throw Error('Select at least one destination.')
+let when=$('when').value?new Date($('when').value).toISOString():''
+if(confirm('Send this video and caption to Upload-Post for PUBLIC posting?\n'+$('pubTitle').value+'\nProfile '+$('profile').value+' · '+targets.join(', ')+'\n'+(when||'Immediately')+'\nConfirm rights, facts, credits and AI disclosure. This uses your account quota.'))await social({action:'publish',id:selected,targets,when,title:$('pubTitle').value,caption:$('caption').value,ai:$('synthetic').checked,approved:true})})
+
+$('sceneLine').onchange=()=>{showMode();$('shotNote').value=artNotes[$('sceneLine').value]||''}
+$('mode').onchange=()=>{story[$('sceneLine').value]=$('mode').value;update()}
+for(let id of ['listen','previewFrame'])$(id).onclick=e=>action(e.target,async()=>{
+let lines=$('script').value.split('\n').map(x=>x.trim()).filter(Boolean)
+if(!lines.length)throw Error('Write a line first.')
+let audio=id==='listen',el=$(audio?'demoVoice':'still')
+let res=await fetch('/audition',{method:'POST',headers:{'X-Studio':'1','Content-Type':'application/json'},body:JSON.stringify({...payload(),index:Number($('sceneLine').value),lines,audio})})
+if(!res.ok)throw Error((await res.json().catch(()=>({}))).error||'Preview failed. Check line and model.')
+if(el.src)URL.revokeObjectURL(el.src)
+el.src=URL.createObjectURL(await res.blob());el.hidden=false
+if(audio)await el.play()
+})
+function idea(parent,topic,category){
+let button=node(parent,'button','Use topic')
+button.onclick=()=>{
+let style=({'Maps and history':'paper-atlas','Body science':'inside-out','Camera tricks':'night-file','Visual puzzles':'deep-dive','Space and sky':'deep-dive','Everyday engineering':'stick-story'})[category]||'night-file'
+$('topic').value=topic;$('topic').dispatchEvent(new Event('input'));$('theme').value=style;$('theme').dispatchEvent(new Event('input'));tab('compose');$('notice').textContent='Topic selected. Search sources and generate a new script before rendering.';scrollTo(0,0)}
+}
+function market(data){
+$('ranking').replaceChildren()
+$('period').textContent=data.begin+' through '+data.end+' · checked '+new Date(data.checked).toLocaleString()+' · '+data.topics.length+' topics'
+for(let x of data.topics){
+let el=node($('ranking'),'div','')
+node(el,'strong',x.topic);node(el,'small',x.category+' · interest '+x.interest+'/100')
+node(el,'div',x.views.toLocaleString()+' views · '+(x.change>0?'+':'')+(x.change??'—')+'%')
+link(el,x.url,'Data');idea(el,x.topic,x.category)}
+$('country').onchange=()=>{$('trends').replaceChildren()
+let list=data.trending.filter(x=>x.country===$('country').value)
+if(!list.length)$('trends').textContent='Feed unavailable.'
+for(let x of list){let el=node($('trends'),'div','');el.className='scene';node(el,'strong',x.topic+'  ');node(el,'small',x.published);link(el,'https://trends.google.com/trending?geo='+x.country,'Feed');idea(el,x.topic,x.category)}}
+$('country').onchange()
+}
+api('/snapshot').then(market).catch(()=>{$('period').textContent='Refresh to load public data.'})
+$('rescan').onclick=e=>action(e.target,async()=>market(await api('/niches',{extra:$('seeds').value})))
+$('importCSV').onclick=e=>action(e.target,async()=>{
+let file=$('channelCSV').files[0];if(!file)throw Error('Select the video table CSV.')
+if(file.size>8000000)throw Error('Choose a CSV smaller than 8 MB.')
+let fd=new FormData();fd.append('file',file);let groups=await api('/niches',fd)
+$('groups').replaceChildren();let leaders=[]
+for(let x of groups){
+let el=node($('groups'),'div','');node(el,'strong',x.category+' · '+x.format)
+node(el,'small',x.videos+' videos · '+x.views+' total views')
+node(el,'div','Median views per upload '+x.typical)
+node(el,'div','Average viewed '+(x.retention??'—')+'% · Watch hours '+(x.hours??'—'))
+node(el,'div','Subscribers per 1k views '+(x.subs??'—'))
+node(el,'small','Most viewed • '+x.top)
+if(x.videos>=3&&x.category!='Other'&&!leaders.some(y=>y.format==x.format))leaders.push(x)
+idea(el,x.top,x.category)}
+$('audience').textContent=leaders.length?'Strongest median views among topics with 3+ uploads • '+leaders.map(x=>x.format+' / '+x.category).join(', ')+'. Check retention and subscribers before repeating.':'Too few classified uploads to call a pattern. Try several distinct hooks per topic.'})
+$('ytlookup').onclick=e=>action(e.target,async()=>{
+let r=await fetch('/yt-scan',{method:'POST',headers:{'Content-Type':'application/json','X-Studio':'1','X-YT-Key':$('ykey').value},body:JSON.stringify({handle:$('handle').value,region:$('region').value})})
+let rows=await r.json();if(!r.ok)throw Error(rows.error)
+$('youtubes').replaceChildren()
+if(!rows.length)$('youtubes').textContent='No public results.'
+for(let x of rows){let el=node($('youtubes'),'div','');node(el,'strong',x.topic);node(el,'small',x.category+' • '+x.daily+' views per day');link(el,x.url,'Watch');idea(el,x.topic,x.category)}})
+let signalsNow=[],savedDrafts=[],suggestion=null
+$('excludeTopics').value=localStorage.getItem('skip-topics')??'moon, lunar'
+$('excludeTopics').oninput=()=>localStorage.setItem('skip-topics',$('excludeTopics').value)
+function banned(text){return $('excludeTopics').value.split(',').map(v=>v.trim().toLowerCase()).some(term=>term&&text.toLowerCase().includes(term))}
+const payload=()=>({...values(),artNotes,shotKeys,reviewNotes:$('reviewNotes').textContent,alternatives:Array.from($('openings').children,b=>b.textContent),signalNote:$('why').textContent,direction:$('directionSetting').value,story,model:$('model').value,sources:refs.map(x=>x.text).join(' ')})
+const report=s=>$('progress').textContent=s
+function bindProducer(id,cb){$(id).onclick=e=>action(e.currentTarget,async()=>{try{await cb()}catch(err){report(err.message);throw err}})}
+async function reloadShelf(){
+ savedDrafts=await api('/producer/library')
+ $('shelf').replaceChildren(...savedDrafts.map((x,i)=>new Option(x.series,i)))
+}
+async function saveDraft(){
+ const q=payload()
+ await api('/producer/save',q);await reloadShelf();report('Saved '+q.series)
+}
+bindProducer('storeProject',saveDraft)
+bindProducer('restore',async()=>{const o=savedDrafts[$('shelf').value];if(o){fill(o);paint();report('Opened '+o.series)}})
+bindProducer('nextPart',async()=>{
+ if(!$('continuity').value.trim())throw Error('Add or edit a recap first.')
+ const current=payload()
+ if(!current.series.trim())throw Error('Name the series first.')
+ const episode=current.series+' · Part '+current.part
+ await api('/producer/save',{...current,series:episode})
+ $('structure').value='Serial'
+ $('memory').value+='\nPart '+current.part+' — '+current.continuity
+ $('part').value=Number(current.part)+1
+ for(const id of ['topic','script','title','description','hook','continuity','revision'])$(id).value=''
+ $('openings').replaceChildren();$('reviewNotes').textContent='';$('proposal').hidden=true
+ artNotes={};shotKeys={};story={};refs=[];plan=[];$('scenes').replaceChildren();$('sources').replaceChildren();update();await saveDraft()
+ report('Previous part saved. Add the next brief or scan for a new angle.')
+})
+async function scanSignals(){
+ report('Checking public regional search feeds…')
+ const d=await api('/producer/trends',{});signalsNow=d.items
+ const box=$('signalList');box.replaceChildren()
+ node(box,'p',d.regions.join(' · ')+' / '+new Date(d.checked).toLocaleString()+' · ranked by region count, then recency. Search interest only.')
+ for(const x of signalsNow){
+  let b=node(box,'button',x.topic+' · '+x.countries.join(', '));b.title=x.published
+  b.onclick=()=>{$('topic').value=x.topic;$('topic').dispatchEvent(new Event('input'));$('why').textContent='Selected search signal. Add an original premise or verified facts.'}
+ }
+ report('Signals ready.')
+}
+bindProducer('signals',scanSignals)
+async function chooseSignal(){
+ if($('genre').value!='fiction')throw Error('For factual drafts choose a topic and supply verified facts.')
+ if(!signalsNow.length)await scanSignals()
+ report('Matching current signals to the niche…')
+ const before=$('topic').value
+ let candidates=signalsNow.filter(item=>!banned(item.topic))
+ let x,signal
+ const q=payload()
+ for(let pass=0;pass<3;pass++){
+  if(!candidates.length)throw Error('No eligible signals. Change the skip list or use your own brief.')
+  x=await api('/producer/pick',{...q,nicheBrief:q.nicheBrief+' Avoid these topics: '+$('excludeTopics').value,items:candidates})
+  signal=candidates[Number(x.index)]
+  if(!banned(x.premise))break
+  candidates=candidates.filter(v=>v!==signal)
+ }
+ if(banned(x.premise))throw Error('The writer returned excluded topics. Pick a signal manually.')
+ if(before!==$('topic').value)throw Error('Brief changed. Retry when ready.')
+
+ $('why').textContent=signal.topic+' · '+signal.countries.join(', ')+' — '+x.reason
+ const complete=x.premise.match(/^.*[.!?](?=\s|$)/s)
+ $('topic').value=complete?complete[0]:x.premise;$('topic').dispatchEvent(new Event('input'));report('Story angle ready.')
+}
+bindProducer('pick',chooseSignal)
+bindProducer('learn',async()=>{
+ const f=$('audFile').files[0];if(!f)throw Error('Choose a YouTube Studio CSV.')
+ const body=new FormData();body.append('file',f)
+ const d=await api('/producer/audience',body)
+ $('audienceHint').value=d.kind+' · median '+d.metric+'\n'+d.groups.map(x=>x.label+' '+x.median+'% ('+x.count+' videos'+(x.count<3?', low sample':'')+')').join('\n')
+ update()
+})
+function applyDraft(r){
+ $('reviewNotes').textContent=''
+ const old=$('script').value.split('\n').filter(x=>x.trim())
+ artNotes={...r.artNotes,...Object.fromEntries(Object.entries(artNotes).filter(([i])=>old[i]===r.lines[i]))}
+ $('shotNote').value=artNotes[$('sceneLine').value]||''
+ story=Object.fromEntries(Object.entries(story).filter(([i])=>old[i]===r.lines[i]))
+ $('script').value=r.lines.join('\n');$('title').value=r.title;$('description').value=r.description;$('continuity').value=r.continuity;$('hook').value=''
+ plan=[];$('scenes').replaceChildren();$('openings').replaceChildren();$('proposal').hidden=true
+ displayHooks(r.hooks)
+ update();report('Draft ready. Review speech, visuals and continuity.')
+}
+function displayHooks(hooks){
+ for(const hook of hooks){
+  const b=node($('openings'),'button',hook)
+  b.onclick=()=>{let a=$('script').value.split('\n');a[0]=hook;$('script').value=a.join('\n');delete story[0];plan=[];$('scenes').replaceChildren();update()}
+ }
+
+}
+async function writeEpisode(revise=false,polish=false){
+ const q=payload()
+ if(!looks[q.theme])throw Error('Choose a production style.')
+ if(revise&&!q.topic.trim())q.topic=q.title||'Revise the supplied script.'
+ if(revise&&!$('revision').value.trim())throw Error('Enter your edit notes first.')
+ report('Writing with '+q.model+(polish?' and editing the story…':'…'))
+ const r=await api('/producer/write',{...q,polish,revision:revise?$('revision').value:''})
+ if(revise||Object.keys(values()).some(k=>q[k]!==$(k).value)){
+   suggestion=r;$('proposed').value=r.lines.join('\n');$('proposal').hidden=false;report('Compare the suggestion with your current draft.')
+   $('proposal').scrollIntoView();return false
+ }
+ applyDraft(r);return true
+}
+bindProducer('revise',()=>writeEpisode(true))
+$('acceptRewrite').onclick=()=>applyDraft({...suggestion,lines:$('proposed').value.split('\n').filter(x=>x.trim())})
+$('discardRewrite').onclick=()=>$('proposal').hidden=true
+async function inspectScript(reviewStory=true){
+ const result=await api('/producer/check',{...payload(),reviewStory})
+ $('reviewNotes').textContent=[result.review,...result.warnings,...result.plan.map((x,i)=>(i+1)+' · '+x.voice+' · '+x.delivery+' · '+x.pause+'s · '+x.effect)].join('\n')
+ update();return result
+}
+bindProducer('storyCheck',()=>inspectScript())
+async function automated(discover){
+ const q=payload()
+ if(q.script.trim()){await api('/producer/save',{...q,series:'Backup '+new Date().toISOString()});await reloadShelf()}
+ const job=await api('/producer/automatic',{...q,discover,excludeTopics:$('excludeTopics').value})
+ report('Background production queued. Open Exports to review or edit the new cut.')
+ tab('library');await refresh();$('recent').scrollIntoView()
+}
+bindProducer('fromBrief',()=>automated(false))
+bindProducer('autoCut',()=>automated(true))
+bindProducer('suggestShot',async()=>{
+ if($('palette').value==='motion'){
+ const k=$('sceneLine').value
+ artNotes[k]=$('shotNote').value.trim()||$('script').value.split('\n').filter(x=>x.trim())[Number(k)]
+ await navigator.clipboard.writeText(artNotes[k]);update();report('Video prompt copied.');return
+ }
+ if($('palette').value!=='legacy'){
+ const k=$('sceneLine').value
+ if(!k)throw Error('Select a line first')
+ artNotes[k]=$('shotNote').value.trim();story[k]='auto';update();$('previewFrame').click();return
+ }
+ const i=$('sceneLine').value,line=$('script').value.split('\n').map(x=>x.trim()).filter(Boolean)[i]
+ const x=await api('/producer/visual',{model:$('model').value,line,note:$('shotNote').value,modes:Array.from($('mode').options,o=>o.value)})
+ if(i!==$('sceneLine').value)return
+ $('shotReason').textContent=x.mode+' · '+x.reason+' '
+ node($('shotReason'),'button','Apply shot').onclick=()=>{if(i!==$('sceneLine').value)return;story[i]=x.mode;update();$('previewFrame').click()}
+})
+reloadShelf()
+api('/producer/voices').then(list=>{$('castIds').textContent=list.join(' · ');for(let v of list)if(!Array.from($('voice').options).some(o=>o.value===v))$('voice').add(new Option(v,v));let draft=JSON.parse(localStorage.getItem('studio-v3')||'{}');if(list.includes(draft.voice))$('voice').value=draft.voice})
+
+
+bindProducer('useShot',async()=>{
+ const i=$('sceneLine').value,f=$('shotUpload').files[0]
+ if(!f||!i)throw Error('Select a scene and file first.')
+ const fd=new FormData();fd.append('file',f)
+ const x=await api(f.type.startsWith('video/')||/\.(mov|mp4|webm)$/i.test(f.name)?'/producer/video':'/producer/image',fd)
+ story[i]=x.mode;update();$('previewFrame').click()
+})
+async function openProject(){
+ const params=new URLSearchParams(location.search),id=params.get('edit')||params.get('post')
+ if(params.get('view')==='radarTab')tab('radarTab')
+ if(!id||!/^[a-f0-9]{32}$/.test(id))return
+ if(params.has('post')){
+    await refresh()
+    const b=document.querySelector('[data-post="'+id+'"]')
+    if(b)b.click()
+    else throw Error('Only completed exports can be prepared for posting.')
+    return
+ }
+ const o=await api('/media/'+id+'/project.json')
+ if(values().script.trim()&&values().script!==o.script)await api('/producer/save',{...payload(),series:'Backup '+new Date().toISOString()})
+ if(o.voice&&!Array.from($('voice').options).some(v=>v.value===o.voice))$('voice').add(new Option(o.voice,o.voice))
+ fill({script:'',topic:'',memory:'',series:'',continuity:'',title:'',description:'',hook:'',part:1,structure:'Standalone',directionSetting:'Auto',...o})
+ paint();tab('compose');$('script').scrollIntoView({block:'center'})
+}
+openProject().catch(e=>{$('notice').textContent=e.message})
+</script></html>

@@ -1,0 +1,16 @@
+<style>
+#room{width:min(1020px,94vw);max-width:96vw;max-height:94vh;padding:22px;box-sizing:border-box}
+#room::backdrop{background:#05060be6}#room header{padding:0 0 14px;gap:10px}#desk{display:grid;grid-template-columns:minmax(230px,40%) 1fr;gap:22px}
+#desk[hidden]{display:none}#desk video{max-height:60vh;margin:0 0 10px;border-radius:12px}#takes{display:grid;gap:5px;max-height:26vh;overflow:auto;margin-bottom:12px}
+#takes button{text-align:left;font-size:14px;padding:10px;background:#262a34;color:#eee}
+#takes button.pick{background:#ffe1a0;color:#191820}#room textarea{height:88px;min-height:0;padding:10px;font-size:16px}
+#selectors{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;margin:10px 0}
+#selectors label{font-size:12px;color:#b5baca}#selectors select{display:block;width:100%;padding:8px;font-size:14px}
+#promo{white-space:pre-line;font-size:14px}#progress{display:block;white-space:pre-line;padding:8px 0}
+#room button{font-size:14px}#room .bar{flex-wrap:wrap}#desk a{display:inline-block;margin:4px 10px 6px 0}
+@media(max-width:710px){#desk{grid-template-columns:1fr}#desk video{max-height:34vh}#takes{max-height:15vh}}
+</style>
+<dialog id=room><header><strong id=roomTitle>Editor room</strong><button id=exitRoom>Close</button></header><small id=progress role=status></small>
+<div id=desk hidden><div><video id=monitor controls playsinline preload=metadata></video><a id=saveMp4 download>↓ Video</a><a id=saveZip download>↓ Full package</a><details open><summary>Posting notes</summary><div id=promo></div><button id=copyPost>Copy caption & tags</button></details></div>
+<div><div id=takes></div><small id=lineName></small><textarea id=dialogue maxlength=200></textarea><div id=selectors></div>
+<div class=bar><button id=applyCut class=primary>Save new cut</button><button id=retake>Redo shot</button><button id=editAll>Full script</button></div><small>One line per shot. Keep a similar length to preserve timing. Redo changes the camera angle. Previous cuts stay in My cuts.</small></div></div></dialog>

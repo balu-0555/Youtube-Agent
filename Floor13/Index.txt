@@ -1,0 +1,61 @@
+00:00    #01   Fenrir   US English
+00:05    #02   Nicole   US English
+00:12    #03   George   UK English
+00:18    #04   Bella   US English
+00:23    #05   Puck   US English
+00:28    #06   Emma   UK English
+00:32    #07   Onyx   US English
+00:38    #08   Heart   US English
+00:42    #09   Storyteller   Studio blend
+00:48    #10   Velvet   Studio blend
+00:53    #11   Spark   Studio blend
+00:58    #12   Bright   Studio blend
+01:03    #13   Alloy   US English
+01:08    #14   Aoede   US English
+01:13    #15   Jessica   US English
+01:17    #16   Kore   US English
+01:23    #17   Nova   US English
+01:27    #18   River   US English
+01:32    #19   Sarah   US English
+01:37    #20   Sky   US English
+01:42    #21   Adam   US English
+01:47    #22   Echo   US English
+01:52    #23   Eric   US English
+01:56    #24   Liam   US English
+02:01    #25   Michael   US English
+02:06    #26   Santa   US English
+02:12    #27   Alice   UK English
+02:17    #28   Isabella   UK English
+02:22    #29   Lily   UK English
+02:27    #30   Daniel   UK English
+02:32    #31   Fable   UK English
+02:37    #32   Lewis   UK English
+02:42    #33   Dora   Spanish voice • English test
+02:47    #34   Alex   Spanish voice • English test
+02:51    #35   Santa   Spanish voice • English test
+02:56    #36   Siwis   French voice • English test
+03:01    #37   Alpha   Hindi voice • English test
+03:06    #38   Beta   Hindi voice • English test
+03:11    #39   Omega   Hindi voice • English test
+03:16    #40   Psi   Hindi voice • English test
+03:22    #41   Sara   Italian voice • English test
+03:26    #42   Nicola   Italian voice • English test
+03:31    #43   Alpha   Japanese voice • English test
+03:36    #44   Gongitsune   Japanese voice • English test
+03:42    #45   Nezumi   Japanese voice • English test
+03:48    #46   Tebukuro   Japanese voice • English test
+03:53    #47   Kumo   Japanese voice • English test
+03:59    #48   Dora   Portuguese voice • English test
+04:03    #49   Alex   Portuguese voice • English test
+04:08    #50   Santa   Portuguese voice • English test
+04:13    #51   Xiaobei   Mandarin voice • English test
+04:18    #52   Xiaoni   Mandarin voice • English test
+04:22    #53   Xiaoxiao   Mandarin voice • English test
+04:27    #54   Xiaoyi   Mandarin voice • English test
+04:31    #55   Yunjian   Mandarin voice • English test
+04:36    #56   Yunxi   Mandarin voice • English test
+04:40    #57   Yunxia   Mandarin voice • English test
+04:45    #58   Yunyang   Mandarin voice • English test
+04:49    #59   Northern English   UK • Review usage rights
+04:54    #60   Ryan   US • Private demo only
+04:58    #61   Maya   Telugu • Translation

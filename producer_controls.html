@@ -1,0 +1,21 @@
+<div id="producer" style="background:#161d2c;padding:16px;border-radius:14px;margin:12px 0">
+<h2>Producer</h2><small>Discover → write → direct → review</small>
+<div class=row><div><label>Story type</label><select id=genre><option value=fiction>Original fiction</option><option value=facts>Factual explainer</option></select></div><div><label>Structure</label><select id=structure><option>Standalone</option><option>Serial</option></select></div><div><label>Part</label><input id=part type=number min=1 value=1></div></div>
+<label>Audience and niche</label><input id=nicheBrief value="Global English audience · suspense, impossible choices and short mysteries">
+<button id=signals>Scan trends</button> <button id=pick>Suggest story angle</button>
+<div id=signalList style="max-height:210px;overflow:auto"></div><p id=why></p>
+<details><summary>Learn from my audience</summary><p>Import a YouTube Studio CSV locally. Include Video title and Stayed to watch (%) or Average percentage viewed (%). Add Hook type to compare your actual opening styles.</p><input id=audFile type=file accept=".csv"><button id=learn>Compare retention</button><textarea id=audienceHint rows=3 placeholder="Audience findings or creative preferences"></textarea></details>
+<details><summary>Projects and series memory</summary>
+<select id=shelf></select><button id=restore>Open saved draft</button>
+<label>Project or series name</label><input id=series maxlength=80 placeholder="Name this project">
+<label>Private continuity notes</label><textarea id=memory rows=4></textarea>
+<label>Current episode recap · edit before continuing</label><textarea id=continuity rows=3></textarea>
+<button id=storeProject>Save draft</button> <button id=nextPart>Save and start next part</button></details>
+<div class=row><div><label>Performance</label><select id=directionSetting><option>Auto</option><option>Classic</option></select></div><div><label>Earshot</label><select id=effects><option>Auto</option><option>Off</option></select></div></div>
+<details><summary>Cast and timing overrides</summary>
+<label>One character per line · Name=voice_id</label><textarea id=roles rows=2>Alex=bm_fable
+Maya=af_nicole</textarea>
+<small>Start a dialogue line with Maya: or another assigned name. For finer control try [Hushed, 0.2, rain] Maya: Who's there? Use Natural, Confiding, Urgent, Hushed or Stunned. Effects include rain, buzz, knock, answer, bell, pulse, hit, hum, slide and off. Pauses are seconds. Narrator uses the Kokoro voice menu.</small><div id=castIds></div></details>
+<button id=autoCut class=cta>Find a story and render for review</button>
+<small>Uses the selected style and local model. Fiction only. Never publishes.</small>
+<div id=progress role=status></div></div>

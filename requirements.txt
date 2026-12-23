@@ -1,0 +1,11 @@
+Flask
+waitress
+requests
+beautifulsoup4
+numpy
+scipy
+Pillow
+imageio-ffmpeg
+moderngl
+kokoro-onnx
+faster-whisper
